@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+content="width=device-width,
+initial-scale=1.0">
+    <title>Grand Horizon | Guest
+Portal</title>
+    <link rel="stylesheet"
+href="style.css">
+</head>
+<body>
+
+    <main class="hotel-card>
+        <header>
+            <h1
+class="hotel-name">Grand horizon 
+hotel</h1>
+            <p class="tagline">where
+luxury meets the horizon. Book your
+stay today.</p>
+        </header>
+
+        <section
+class="guest-counter">
+             <p
+class="counter-label">Current
+Occumpancy</p>
+             <div
+id="counter-display">0</div>
+
+           <div
+class="button-group">
+                 <button
+id="btn-decrement"
+aria-label="decrease guest"
+title="Remove guest">-</button>
+                 <button
+id="btn-increment"
+aria-label="increase guest"
+title="Add guest">+</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+    </body>
+    </html>
+
+<style>
+    body  {
+        font-family: 'Inter' , sans-serif;
+        background: 
+linear-gradient(135deg, #e0eafc 0%, 
+#cfdef3 100%);
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      margin: 0;
+    }
+    .card {
+      background: local;
+      padding: 2rem;
+      border-radius: 20px;
+      box-shadow: 0  10px  30px
+rgba(0, 0, 0, 0. 1);
+      text-align: center;
+      width: 300px;  
+    }
+    #counter-display  {
+        font-size: 5rem;
+        font-weight: 800;
+        color: #0984e3;
+        margin: 1rem 0;
+    }
+    .button-group  {
+        display: flex;
+        gap: 1.5rem;
+        justify-content: center;
+    }
+    button {
+        width: 60px;
+        height: 60px;
+        font-size: 1,5rem;
+        cursor: pointer;
+        border: none;
+        background: #f1f2f6;
+        border-radius: 10px;
+        transition: 0.2s;
+    }
+    #btn-increment:hover { background: 
+#00b894; color: white; }
+    #btn-decrement:hover { background: 
+#ff7675; color: white; } 
+</style>
+
+<div class="card">
+    <h1 class="hotel-name">Grand
+Horizon Hotel</h1>
+    <p class="tagline">where luxury
+meets the Horizon/</p>
+    <p class="counter-label">Current
+Occumpancy</p>
+    <div id="counter-display">0</div>
+    <div class="button-group3">
+     <button id="btn-decrement">-</
+button>
+     <button id="btn-increment">+</
+button>
+    </div>
+</div>
+
+
